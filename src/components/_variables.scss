@@ -1,0 +1,33 @@
+// Variables
+$primary-color: #22c55e;
+$secondary-color: #1ea853;
+$dark-bg: #0f172a;
+$light-text: #f1f5f9;
+
+// Example component structure
+.home-page {
+  padding: 2rem;
+  margin-top: 5rem;
+}
+
+.section {
+  margin-bottom: 3rem;
+  animation: fadeInUp 0.8s ease-in-out;
+}
+
+.btn {
+  background-color: $primary-color;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.6rem;
+  border-radius: 0.4rem;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background-color: $secondary-color;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(34, 197, 94, 0.4);
+  }
+}

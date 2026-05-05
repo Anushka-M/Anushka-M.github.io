@@ -1,0 +1,43 @@
+@import '../../components/_variables.scss';
+
+.home-page {
+  padding: 2rem;
+  margin-top: 2rem;
+  animation: fadeIn 0.8s ease-in-out;
+
+  h1 {
+    color: $primary-color;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+  }
+
+  p {
+    font-size: 1.1rem;
+    color: $light-text;
+    margin-bottom: 2rem;
+  }
+}
+
+.section {
+  margin-bottom: 3rem;
+  animation: fadeInUp 0.8s ease-in-out;
+}
+
+.btn {
+  background-color: $primary-color;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.6rem;
+  border-radius: 0.4rem;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  font-weight: 500;
+
+  &:hover {
+    background-color: $secondary-color;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(34, 197, 94, 0.4);
+  }
+}
